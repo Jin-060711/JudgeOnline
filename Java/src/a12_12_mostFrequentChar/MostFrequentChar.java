@@ -42,6 +42,5 @@ public class MostFrequentChar {
             wordTime = "times";
         }
 
-        System.out.println("Most frequent character: '" + maxChar  + "' appears " + maxCount + " " + wordTime);
-    }
+System.out.println("Most freqüent character: '" + maxChar + "' appears " + maxCount + " " + wordTime);    }
 }
