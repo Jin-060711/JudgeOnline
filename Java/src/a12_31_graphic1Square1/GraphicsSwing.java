@@ -250,7 +250,17 @@ public class GraphicsSwing extends JFrame {
         // Substitueix el return null per retornar el text que forma el rombe.
         // ==================================================================
 
-        String str = "Complete the method buildAscendingTriangle2";
+        String str = "";
+
+        for(int fila = 0; fila < lines; fila++){
+            for(int colEsp = 0; colEsp < lines - fila - 1; colEsp++){
+                str += " ";
+            }
+            for(int col = 0; col <= fila; col++){
+                str += c;
+            }
+            str += "\n";
+        }
 
         return str;
         // ==================================================================

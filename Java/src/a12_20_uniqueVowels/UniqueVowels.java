@@ -28,7 +28,6 @@ public class UniqueVowels {
 
             if (esVocal) {
                 boolean jaExisteix = false;
-                // Mirem si ja tenim AQUESTA MATEIXA vocal (accent inclòs) a vowelsFound
                 for (int o = 0; o < vowelsFound.length(); o++) {
                     if (vowelsFound.charAt(o) == actualUpper) {
                         jaExisteix = true;
