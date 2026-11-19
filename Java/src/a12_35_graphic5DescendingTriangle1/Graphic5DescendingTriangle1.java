@@ -15,7 +15,7 @@ public class Graphic5DescendingTriangle1 {
 
         for(int fila = lines; fila > 0; fila--){
             for(int col = 0; col < fila; col++){
-                System.out.print("a");
+                System.out.print(c);
             }
             System.out.println();
         }
