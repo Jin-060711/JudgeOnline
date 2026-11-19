@@ -12,8 +12,8 @@ public class Graphic1Square1 {
         System.out.println("Enter character:");
         char ch = sc.next().charAt(0);
 
-        for(int fila = 0; fila <= numLin; fila++){
-            for(int col = 0; col <= numLin; col++){
+        for(int fila = 0; fila < numLin; fila++){
+            for(int col = 0; col < numLin; col++){
                 System.out.print(ch);
             }
             System.out.println();
