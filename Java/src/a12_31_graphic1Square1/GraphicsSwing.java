@@ -325,8 +325,15 @@ public class GraphicsSwing extends JFrame {
         // Substitueix el return null per retornar el text que forma el rombe.
         // ==================================================================
 
-        String str = "Complete the method buildPyramid";
-
+        String str = "";
+        for(int fila = 0; fila < lines; fila++){
+            for(int espai = 0; espai < lines - fila -1; espai++){
+                str += " ";
+            }for(int col = 0; col < 2*fila + 1; col++){
+                str += c;
+            }
+            str += "\n";
+        }
         return str;
         // ==================================================================
         // >>> FI PART DE L'ALUMNE <<<
