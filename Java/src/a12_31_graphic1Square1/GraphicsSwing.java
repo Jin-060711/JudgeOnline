@@ -27,6 +27,8 @@ import java.awt.GridBagLayout;
 import java.awt.GridLayout;
 import java.awt.Insets;
 import java.awt.RenderingHints;
+import java.util.Random;
+import java.util.Scanner;
 
 import javax.swing.Box;
 import javax.swing.BoxLayout;
@@ -379,20 +381,46 @@ public class GraphicsSwing extends JFrame {
         // ==================================================================
     }
 
-    private String buildPyramidRandoms(int lines, char star) {
+        private String buildPyramidRandoms(int lines, char star) {
+        // ==================================================================
         // >>> INICI PART DE L'ALUMNE <<<
         //
-    	// Aqui has de traslladar el codi que vas fer a Graphic9PyramidRandom.java.
+        // Aqui has de traslladar el codi que vas fer a Graphic9PyramidRandom.java.
         // Implementa la piramide amb caracters aleatoris.
         // Utilitza String letters = "+~ox*O"; i un Random entre 0 i 5.
         // La primera linia ha de ser l'estrella seleccionada.
         // Substitueix el return null per la teva implementacio.
-        // >>> FI PART DE L'ALUMNE <<<
+        // ==================================================================
+        String str = "";
+        Random rnd = new Random();
+        String letters = "+~ox*O";
 
-        String str = "Complete the method buildPyramidRandoms";
+        for (int espai = 0; espai < lines - 1; espai++) {
+            str += " ";
+        }
+        str += star + "\n";
+
+        for (int fila = 0; fila < lines; fila++) {
+            int quantEspais = lines - fila - 1;
+            for (int e = 0; e < quantEspais; e++) {
+                str += " ";
+            }
+
+            int quantCaracters = fila * 2 + 1;
+            for (int c = 0; c < quantCaracters; c++) {
+                int index = rnd.nextInt(6);
+                char caracterAleatori = letters.charAt(index);
+                str += caracterAleatori;
+            }
+            str += "\n";
+        }
 
         return str;
+        // ==================================================================
+        // >>> FI PART DE L'ALUMNE <<<
+        // ==================================================================
     }
+
     private JPanel createHeaderPanel() {
         JPanel header = new JPanel(new BorderLayout(24, 0)) {
             @Override
