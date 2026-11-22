@@ -349,8 +349,30 @@ public class GraphicsSwing extends JFrame {
         // Substitueix el return null per retornar el text que forma el rombe.
         // ==================================================================
 
-        String str = "Complete the method buildRhombus";
+        String str = "";
+        for(int fila = 0; fila < lines; fila++){
+            int espais = lines - fila - 1;
+            for(int e = 0; e < espais; e++){
+                str += " ";
+            }
+            int caracters = fila * 2 + 1;
+            for(int ch = 0; ch < caracters; ch++){
+                str += c;
+            }
+            str += "\n";
+        }
 
+        for(int fila = lines - 2; fila >= 0; fila--){
+            int espais = lines - fila - 1;
+            for(int e = 0; e < espais; e++){
+                str += " ";
+            }
+            int caracters = fila * 2 + 1;
+            for(int ch = 0; ch < caracters; ch++){
+                str += c;
+            }
+            str += "\n";
+        }
         return str;
         // ==================================================================
         // >>> FI PART DE L'ALUMNE <<<
