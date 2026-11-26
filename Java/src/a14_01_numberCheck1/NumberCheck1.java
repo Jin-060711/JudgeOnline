@@ -10,7 +10,7 @@ public class NumberCheck1{
         checkEvenOdd();
         checkSign();
         checkDigits();
-        checkPrime();
+        checkPrime(number); // Pasa el parametre que inicialitza amb un nombre
         printEndMessage();
     }
 
@@ -93,7 +93,7 @@ public class NumberCheck1{
         }
     }
 
-    public static void checkPrime() {
+    public static void checkPrime(int number) {// int number --> parametre
         //String listNum = number + "";
         boolean esPrimer = true;
         
