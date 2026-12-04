@@ -1,7 +1,22 @@
 package a14_19_carRegistration;
 
-public class CarRegistration {
+import java.util.Scanner;
 
+public class CarRegistration {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter car registration: ");
+        String matricula = sc.nextLine();
+
+        CarRegistration cr = new CarRegistration();
+
+        if (cr.isValid(matricula)) {
+            System.out.println("VALID");
+        } else {
+            System.out.println("NOT VALID");
+        }
+    }
+    
     public boolean isValid(String str) {
         if (str.length() != 7) {
             return false;

@@ -8,7 +8,7 @@ public class Aeroplane {
         int hores = (int) totalHours;
         int minuts = (int) Math.round((totalHours - hores) * 60);
 
-        String result = String.format("Time: %02d:%02d",hores,minuts);
+        String result = String.format("%02d:%02d",hores,minuts);
         return result;
     }
 }

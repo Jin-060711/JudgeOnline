@@ -1,22 +1,18 @@
 package a14_21_aeroplane;
-
 import java.util.Scanner;
-
-import a14_19_carRegistration.CarRegistration;
 
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.print("Enter car registration: ");
-        String matricula = sc.nextLine();
 
-        CarRegistration cr = new CarRegistration();
+        System.out.println("Enter distance in Km:");
+        double distance = sc.nextDouble();
+        System.out.println("Enter speed in Km/h:");
+        double speed = sc.nextDouble();
 
-        if (cr.isValid(matricula)) {
-            System.out.println("VALID");
-        } else {
-            System.out.println("NOT VALID");
-        }
-        sc.close();
+        Aeroplane avio = new Aeroplane();
+        //String res = avio.flightTime(distance, speed);
+
+        System.out.println("Time: " + avio.flightTime(distance, speed));
     }
 }
