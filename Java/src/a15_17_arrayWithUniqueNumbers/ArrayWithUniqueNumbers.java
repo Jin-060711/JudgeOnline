@@ -51,7 +51,6 @@ public class ArrayWithUniqueNumbers {
                 index++;
             }
         }
-
         return nouArray;
     }
 }
